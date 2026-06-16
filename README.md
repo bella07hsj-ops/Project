@@ -35,3 +35,6 @@ theory.
 - `scripts/Main.gd` — connects the nodes and handles the buttons
 - `scripts/Projectile.gd`, `CupPendulum.gd`, `SpringGun.gd` — animations
 - `scripts/GraphPanel.gd` — draws the graph
+
+
+
